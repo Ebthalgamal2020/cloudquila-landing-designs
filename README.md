@@ -1,6 +1,6 @@
 # Cloudquila landing page designs
 
-Seven design versions for review. Open `index.html` to see them all, or use the **Design** button in the header of any page to move between them.
+Eight design versions for review. Open `index.html` to see them all, or use the **Design** button in the header of any page to move between them.
 
 | # | Design | File |
 |---|---|---|
@@ -11,6 +11,7 @@ Seven design versions for review. Open `index.html` to see them all, or use the 
 | 5 | See your whole business | `whole-business.html` |
 | 6 | The messy desk | `messy-desk.html` |
 | 7 | Everything has its place | `everything-has-its-place.html` |
+| 8 | The last invoice | `last-invoice.html` |
 
 On design 1, the **Before / New** switch at the bottom left shows the page before the last edits (`landing-page-before.html`).
 
