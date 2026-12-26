@@ -286,5 +286,5 @@ $('cf').onsubmit=e=>{e.preventDefault();const t=$('ci').value.trim();if(!t)retur
 rule();render();ready=true;
 const hotk=window.claude?.hot,F=['f1','f2','f3','f4','f6'];hotk?.snapshot?.(()=>({S,f:F.map(i=>$(i).value)}));hotk?.ready?.(d=>{if(!d?.S)return;stop();Object.assign(S,d.S);d.f?.forEach((v,i)=>$(F[i]).value=v);render();pass()});
 }</script>
-<script src="switcher.js"></script>
+<script src="switcher.js?v=3"></script>
 </body></html>
